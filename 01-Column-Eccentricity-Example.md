@@ -6,9 +6,9 @@ Column eccentricities present an undesired disturbance in the flow of forces. In
 
 # Assumptions & Limitations
 
-- Ensure Revit models are exported with base units in **meters (m)**
-- Slanted columns are not yet supported. If a slanted column is detected, an ```Exception``` will be raised. 
-- The evaluation of a columns uses the baseline as the center of gravity. Correct modelling in Revit needs to be adhered to, to ensure an effective evaluation
+- ⚠ Ensure Revit models are exported with base units in **meters (m)**
+- ⚠ Slanted columns are not yet supported. If a slanted column is detected, an ```Exception``` will be raised.
+- ⚠ The evaluation of a columns uses the baseline as the center of gravity. Correct modelling in Revit needs to be adhered to, to ensure an effective evaluation. Select all columns in the model and deactivate the analytical model
 
 # Liability
 
@@ -27,7 +27,7 @@ Once completed, the repository will appear in the directory of choice:
 
 If not found, the other libraries used by bg_specklepy (mentioned in "Dependencies") will be automatically installed on your machine following a user prompt.
 ## 02 Revit model
-A very simple model is shown below. The model contains three sources of column eccentricity / discontinuity which is intentionally modelled in, in order to show the functionality of the script.
+A very simple model is shown below. The model contains three sources of column eccentricity / discontinuity which is intentionally modelled in, in order to show the functionality of the script. Kindly ensure that the analytical model for all columns are deactivated.
 
 ![image](https://user-images.githubusercontent.com/88777268/231445510-cb93fc68-a441-4596-9122-cf15d14a16c0.png)
 
