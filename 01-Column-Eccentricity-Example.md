@@ -8,7 +8,7 @@ Column eccentricities present an undesired disturbance in the flow of forces. In
 
 - ⚠ Ensure Revit models are exported with base units in **meters (m)**
 - ⚠ Slanted columns are not yet supported. If a slanted column is detected, an ```Exception``` will be raised.
-- ⚠ The evaluation of a columns uses the baseline as the center of gravity. Correct modelling in Revit needs to be adhered to, to ensure an effective evaluation. Select all columns in the model and deactivate the analytical model
+- ⚠ The evaluation of a column uses the baseline as the center of gravity. Correct modelling in Revit needs to be adhered to, to ensure an effective evaluation. **Select all columns in the model and deactivate the analytical model**
 
 # Liability
 
