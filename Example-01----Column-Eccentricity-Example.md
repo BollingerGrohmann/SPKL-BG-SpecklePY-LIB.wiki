@@ -1,12 +1,11 @@
-### Column eccentricity example
 The full Speckle stream can be found [here](https://speckle.xyz/streams/ff47530e95).
-#### Description
+# Description
 Column eccentricities present an undesired disturbance in the flow of forces. In large models, detecting such eccentricities can prove to be a manual and tedious task. In this development, a Revit model is sent to a Speckle branch, interpreted and analysed using the bg_specklepy eccentricity script, with the end result being a graphical output highlighting areas where eccentricities are present.
 
 ![image](https://user-images.githubusercontent.com/32340026/231525528-07d9d564-c5a5-4554-8cad-f10f7ab7b627.png)
 
-#### Detailed steps
-##### 01 Getting started
+# Detailed steps
+## 01 Getting started
 In order to use the library, the repository needs to be stored locally on your machine. This can be done in one of three ways:
 1. Cloning the repository using the *url*;
 2. Cloning the repository using GitHub Desktop (**recommended**); and
@@ -17,7 +16,7 @@ Once completed, the repository will appear in the directory of choice:
 ![image](https://user-images.githubusercontent.com/88777268/231439755-6a6b46bf-0fdc-43bf-bc3a-c29ad7c528b6.png)
 
 If not found, the other libraries used by bg_specklepy (mentioned in "Dependencies") will be automatically installed on your machine following a user prompt.
-##### 02 Revit model
+## 02 Revit model
 A very simple model is shown below. The model contains three sources of column eccentricity / discontinuity which is intentionally modelled in, in order to show the functionality of the script.
 
 ![image](https://user-images.githubusercontent.com/88777268/231445510-cb93fc68-a441-4596-9122-cf15d14a16c0.png)
@@ -25,7 +24,7 @@ A very simple model is shown below. The model contains three sources of column e
 Using the Speckle Connector for Revit, the model can easily be sent to the Speckle server.
 
 ![image](https://user-images.githubusercontent.com/88777268/231449020-ff91712d-fccc-4c50-8b61-a2aa429f1d47.png)
-##### 03 Speckle server
+## 03 Speckle server
 The model can now be found on the Speckle server.
 
 ![image](https://user-images.githubusercontent.com/88777268/231451490-e6e8078f-e037-4a4f-b7e8-e04f60dd5262.png)
@@ -34,7 +33,7 @@ For the column offset evaluation to run, two input parameters are required:
 - The Speckle server url; and
 - The personal access token. (Refer: https://speckle.guide/dev/tokens.html)
 
-##### 04 Running the column eccentricity analysis
+## 04 Running the column eccentricity analysis
 Now, the analysis can be run. 
 * Navigate to the folder directory *SPKL-BG-SPECKLEPY-LIB > Examples*
 * Open the *Analysis_ColumnEccentricity.py* file in your Python environment of choice (for this example, Visual Studio Code was used).
@@ -55,7 +54,7 @@ Now, the analysis can be run.
 
 ![image](https://user-images.githubusercontent.com/88777268/231466068-df92b203-f10d-4349-ae01-7a03ba6687ff.png)
 
-#### Results
+## Results
 
 The results are automatically commited to a branch called *analysis_column_eccentricity*. If this branch does not exist, it will be created. The offsets are represented by spheres.
 
@@ -82,12 +81,12 @@ You can also receive the spheres in your authoring software of choice
 
 ![image](https://user-images.githubusercontent.com/32340026/231527830-8590c2df-6fd8-462d-ba73-01ef36c2d4c4.png)
 
-#### Assumptions & Limitations
+## Assumptions & Limitations
 
 - All models exported from Revit need to be provided in meters (m) as the project parameter for length
 - Slanted columns are not yet supported. If a slanted column is detected, an ```Exception``` will be raised. 
 - The evaluation of a columns uses the baseline as the center of gravity. Correct modelling in Revit needs to be adhered to, to ensure an effective evaluation
 
-#### Liability
+## Liability
 
 - The user of this open-source code is solely responsible for verifying its accuracy and applicability for their intended use. The authors shall not be liable for any errors or bugs in the code. 
