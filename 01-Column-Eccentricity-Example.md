@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/32340026/231525528-07d9d564-c5a5-4554-8cad-f10f7ab7b627.png)
 
-The full Speckle stream can be found [here](https://speckle.xyz/streams/ff47530e95).
+The full Speckle stream can be found [here](https://speckle.xyz/streams/ff47530e95/commits/2f6b9d97f4?overlay=05818f8076).
 # Description
 Column eccentricities present an undesired disturbance in the flow of forces. In large models, detecting such eccentricities can prove to be a manual and tedious task. In this development, a Revit model is sent to a Speckle branch, interpreted and analysed using the bg_specklepy eccentricity script, with the end result being a graphical output highlighting areas where eccentricities are present.
 
